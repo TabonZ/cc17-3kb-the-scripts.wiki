@@ -8,7 +8,7 @@ SDG To Address: SDG 3: Good Health and Well-being: Ensure healthy lives and prom
 
 Target Users and Scope: Target Users Individuals seeking to improve their mental health and well-being, including students, professionals, and anyone experiencing stress or anxiety.
 
-Scope The app will provide users with tools such as daily mental health tips, CalmMind Helper AI for thought input, mood tracking, journaling, and reminders to manage their mental health.
+Scope: The app will provide users with tools such as daily mental health tips, CalmMind Helper AI for thought input, mood tracking, journaling, and reminders to manage their mental health.
 
 Explain why the team choses the SDG to pursue Emphasizes the importance of mental health as a part of overall well-being. Aligns with global trends of increasing mental health issues and the need for accessible digital solutions.
 
