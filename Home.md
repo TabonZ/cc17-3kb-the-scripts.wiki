@@ -20,7 +20,7 @@
 * **How is the application relevant?** The app is relevant in today's context where mental health issues are widespread, and there is an increasing demand for digital mental health solutions. 
 * **How will your timeframe look like?** The project development timeline will be split into phases, starting with a basic version in 3 months, followed by iterative improvements.
 
-**Features: **
+**Features:**
 1. As a user, I should be able to register to the application with my personal information. 
 1. As a user, I should be able to log in to the application with my username and password. 
 1. As a user, I should be able to view daily mental health tips. 
